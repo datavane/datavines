@@ -34,8 +34,8 @@ public enum MetricDimension {
     CONSISTENCY(1,"consistency"),
     EFFECTIVENESS(2,"effectiveness"),
     TIMELINESS(3,"timeliness"),
-    UNIQUENESS(2,"uniqueness"),
-    ACCURACY(3,"accuracy");
+    UNIQUENESS(4,"uniqueness"),
+    ACCURACY(5,"accuracy");
 
     MetricDimension(int code, String description) {
         this.code = code;
