@@ -867,6 +867,7 @@
                 <configuration>
                     <includes>
                         <include>**/plugin/utils/PropertyUtilsTest.java</include>
+                        <include>**/metric/api/MetricDimensionTest.java</include>
                     </includes>
                     <!-- <skip>true</skip> -->
                 </configuration>
